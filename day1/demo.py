@@ -1,0 +1,1 @@
+print('welcome to the day 1 od python classes')
