@@ -46,6 +46,14 @@ print(a,b,c,d)
 #a,b,c,d=0,4.5,'codegnan',true#raises name error
 #print(d)
 '''
+a,b,c='codegnan',2,10
+print(b)
+
+
+
+
+
+
 
 #identifiers-->Names given to the varibles,functions,classes,modules....
 #they aslo follow the rules of varaibles...
