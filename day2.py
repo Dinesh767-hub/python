@@ -45,10 +45,9 @@ a,b,c,d=10,4.58,'CODEGNAN',True
 print(a,b,c,d)
 #a,b,c,d=0,4.5,'codegnan',true#raises name error
 #print(d)
-'''
 a,b,c='codegnan',2,10
 print(b)
-
+'''
 
 
 
@@ -58,5 +57,13 @@ print(b)
 #identifiers-->Names given to the varibles,functions,classes,modules....
 #they aslo follow the rules of varaibles...
 
+#literals-->these are the constants assigned to a variables
+name = 'codegnan'
+age = 9
+price = 45.54
+validation=True
+print(price)
+print(type(price))
+print (type(True))
 
 
