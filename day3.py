@@ -71,7 +71,7 @@ d =complex(age)
 print(d)
 e=bool (age)
 print(e)
-'''
+
 #float-int,complex,bool
 measurement=100.84
 b=int(measurement)
@@ -80,3 +80,13 @@ c=complex(measurement)
 print(c)
 d=bool(measurement)
 print(d)
+
+#boolean-->int,float,complex
+value = True
+b=int(value)
+print(b)
+c =complex(value)
+print(c)
+d=float(value)
+print(d)
+'''
